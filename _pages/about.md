@@ -6,8 +6,7 @@ permalink: /about/
 
 My research focuses on how individuals and teams learn, make decisions, and collaborate effectively in sociotechnical systems. I study teams and technology, examining how training, expertise, and cognition shape performance in contexts ranging from human-AI teaming and human-robot interaction to open source and scientific software development. I also investigate how teams use computational technologies, including AI tools, to coordinate, innovate, and solve problems. 
 
-One of my current research projects aims to advance AI-enabled scientific computing ecosystems that integrate software and human expertise to accelerate discovery. This project is sponsored by a U.S. Department of Energy grant to Argonne National Laboratory, which supports my research at the University of Montana. My work at UM has also included teaching courses in programming and statistics.
-
+<a href="/Next-Gen/">One of my current research projects aims to advance AI-enabled scientific computing ecosystems that integrate software and human expertise to accelerate discovery.</a> This project is sponsored by a U.S. Department of Energy grant to Argonne National Laboratory, which supports my research at the University of Montana. My work at UM has also included <a href="/teaching/">teaching courses in programming and statistics</a>.
 
 I was a Postdoctoral Scholar in the <a href="https://csl.ist.ucf.edu/">Cognitive Sciences Lab</a> and earned a <a href="https://graduate.ucf.edu/profile/olivia-newton">Ph.D. in Modeling and Simulation</a> at the University of Central Florida. I have taught courses in programming and statistics at the University of Montana.
 
