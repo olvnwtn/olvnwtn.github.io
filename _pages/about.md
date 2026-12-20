@@ -12,7 +12,7 @@ My research focuses on how individuals and teams learn, make decisions, and coll
 
 I was a Postdoctoral Scholar in the <a href="https://csl.ist.ucf.edu/">Cognitive Sciences Lab</a> and earned a <a href="https://graduate.ucf.edu/profile/olivia-newton">Ph.D. in Modeling and Simulation</a> at the University of Central Florida.
 
-In my free time, I enjoy hiking, cycling, and baking.
+In my free time, I enjoy hiking, cycling, and baking. My husband, <a href="https://tylertalbot.ai/">Tyler</a>, is an Assistant Professor of Management at the University of Montana.
 
 
 ### Recent News
