@@ -22,7 +22,7 @@ In my free time, I enjoy hiking, cycling, and baking. My husband, <a href="https
 
 * Presented resarch on <a href="https://sc26.conference-program.com/presentation/?id=bof147&sess=sess379">teamwork and AI in scientific computing</a> at <a href="https://sc26.supercomputing.org/">Supercomputing (SC26,</a> November 2026).
 
-* Co-authored the article <a href="https://doi.org/10.1109/MCSE.2026.3685068">Ecosystems for scientific computing in the age of artificial intelligence</a> published in <a href="https://www.computer.org/csdl/magazine/cs">IEEE Computing in Science & Engineering</a> (July 2026).
+* Co-authored the article <a href="https://doi.org/10.1109/MCSE.2026.3685068">Ecosystems for Scientific Computing in the Age of Artificial Intelligence</a> published in <a href="https://www.computer.org/csdl/magazine/cs">IEEE Computing in Science & Engineering</a> (July 2026).
 
 * Presented research on <a href="https://pasc-conference.org/editions/pasc26/presentation/?id=pos129&sess=sess135">teamwork and AI in scientific computing</a> at the <a href="https://pasc26.pasc-conference.org/">Platform for Advanced Scientific Computing Conference (PASC26,</a> June 2026).
 
